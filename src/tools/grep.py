@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
-from speccode.service.tools.registry import ToolDefinition
+from src.tools.registry import ToolDefinition
 
 
 _GREP_HEAD_LIMIT = 200

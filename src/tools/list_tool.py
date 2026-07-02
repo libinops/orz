@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from speccode.service.tools.registry import ToolDefinition
+from src.tools.registry import ToolDefinition
 
 
 def _list_tool(args: dict[str, Any]) -> str:
